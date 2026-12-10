@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://dtc1dviqssgc2"]
+
+[ext_resource type="Script" uid="uid://dwv7837ecjgtj" path="res://scripts/main.gd" id="1_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://yrhhx8tdetbc" path="res://assets/bg.jpg" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://63sqsompmqe4" path="res://assets/monitor.png" id="3_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://6jqp1uk4o4f" path="res://assets/cat.png" id="4_tefeu"]
+[ext_resource type="FontFile" uid="uid://dbeflp22cnoqq" path="res://assets/font.ttf" id="5_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://62dlhw3xcren" path="res://assets/coin.png" id="6_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://c5eyjpwo5irdn" path="res://assets/eye.png" id="7_tipki"]
+[ext_resource type="Texture2D" uid="uid://bl8i8cp6foto5" path="res://assets/webcam.png" id="8_85g3d"]
+[ext_resource type="Texture2D" uid="uid://d2sqq0jbmm58d" path="res://assets/mic.png" id="9_choun"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d4b2a"]
+bg_color = Color(0.84128386, 0.13243088, 0.69002116, 0.25882354)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wi30h"]
+bg_color = Color(1, 0, 0.49803922, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="Main" type="Node2D" unique_id=1060579003]
+script = ExtResource("1_jyhfs")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=241827667]
+position = Vector2(276, 483)
+scale = Vector2(1.5222223, 1.5396825)
+texture = ExtResource("1_o5qli")
+
+[node name="Monitor" type="Sprite2D" parent="." unique_id=718141626]
+position = Vector2(272.00003, 451)
+scale = Vector2(0.42724615, 0.40517578)
+texture = ExtResource("3_tbgi4")
+
+[node name="Cat" type="Sprite2D" parent="." unique_id=956169908]
+position = Vector2(270, 543)
+scale = Vector2(0.38623035, 0.37890625)
+texture = ExtResource("4_tefeu")
+
+[node name="Button" type="Button" parent="." unique_id=946733397]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 6.0
+offset_right = 543.0
+offset_bottom = 965.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="CoinLabel" type="Label" parent="." unique_id=248896765]
+offset_left = 61.0
+offset_top = 20.0
+offset_right = 268.0
+offset_bottom = 105.0
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 32
+text = "Монеты: 0"
+
+[node name="ViewerLabel" type="Label" parent="." unique_id=1352466664]
+offset_left = 62.0
+offset_top = 67.0
+offset_right = 205.0
+offset_bottom = 139.0
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 32
+text = "Зрители: 0"
+
+[node name="Shop" type="VBoxContainer" parent="." unique_id=156894921]
+offset_left = 17.0
+offset_top = 695.0
+offset_right = 534.0
+offset_bottom = 949.0
+theme_override_constants/separation = 10
+
+[node name="BtnWebcam" type="Button" parent="Shop" unique_id=906702993]
+layout_mode = 2
+theme_override_colors/font_color = Color(8.663535e-07, 0.8217981, 0.7552659, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_d4b2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wi30h")
+text = "Вебка (10 монет)"
+
+[node name="BtnMic" type="Button" parent="Shop" unique_id=1205204081]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.8235294, 0.75686276, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_d4b2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wi30h")
+text = "Микрофон (50 монет)"
+
+[node name="BtnEye" type="Button" parent="Shop" unique_id=1012668118]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.8235294, 0.75686276, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_d4b2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wi30h")
+text = "Завоз (150 монет)"
+
+[node name="BtnBooster" type="Button" parent="Shop" unique_id=767341607]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9300004, 0.90643305, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_d4b2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wi30h")
+text = "Клик-бустер (50)"
+
+[node name="BtnReset" type="Button" parent="Shop" unique_id=1782285231]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.87, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_d4b2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wi30h")
+text = "СБРОС"
+
+[node name="CoinIcon" type="TextureRect" parent="." unique_id=1607010789]
+offset_left = 3.0000012
+offset_top = 26.000002
+offset_right = 1222.9996
+offset_bottom = 1246.0
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("6_o6xl0")
+
+[node name="EyeIcon" type="TextureRect" parent="." unique_id=1134171885]
+offset_left = 2.000001
+offset_top = 77.0
+offset_right = 1301.9996
+offset_bottom = 1336.9999
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("7_tipki")
+
+[node name="WebcamSprite" type="Sprite2D" parent="." unique_id=1549475481]
+visible = false
+position = Vector2(427.00003, 413)
+scale = Vector2(0.28710938, 0.2685547)
+texture = ExtResource("8_85g3d")
+
+[node name="MicSprite" type="Sprite2D" parent="." unique_id=586613388]
+visible = false
+position = Vector2(452, 515)
+scale = Vector2(0.22761452, 0.18838951)
+texture = ExtResource("9_choun")
+
+[node name="ChatBox" type="VBoxContainer" parent="." unique_id=260987455]
+offset_left = 17.0
+offset_top = 140.0
+offset_right = 304.0
+offset_bottom = 317.0
+
+[node name="Label" type="Label" parent="ChatBox" unique_id=608937599]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 30
+text = "Чат:"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Shop/BtnWebcam" to="." method="_on_btn_webcam_pressed"]
+[connection signal="pressed" from="Shop/BtnMic" to="." method="_on_btn_mic_pressed"]
+[connection signal="pressed" from="Shop/BtnEye" to="." method="_on_btn_eye_pressed"]
+[connection signal="pressed" from="Shop/BtnBooster" to="." method="_on_btn_booster_pressed"]
+[connection signal="pressed" from="Shop/BtnReset" to="." method="_on_btn_reset_pressed"]
